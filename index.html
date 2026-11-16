@@ -3,23 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Popy Akter — SEO Manager, Technical SEO &amp; GEO Strategist</title>
-    <meta name="description" content="Portfolio of Popy Akter, an SEO Manager specialising in technical SEO, dynamic schema, GEO and AI search visibility, and revenue-driven organic growth across 50+ websites.">
+    <title>Popy Akter | SEO Manager, Technical SEO, GEO &amp; Google Ads</title>
+    <meta name="description" content="Portfolio of Popy Akter, an SEO Manager specialising in technical SEO, dynamic schema, GEO and AI search visibility, Google Ads management, and revenue-driven growth across 50+ websites.">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Popy Akter — SEO Manager, Technical SEO &amp; GEO Strategist">
-    <meta property="og:description" content="Technical SEO, schema architecture, GEO, and revenue-driven organic growth.">
+    <meta property="og:title" content="Popy Akter | SEO Manager, Technical SEO, GEO &amp; Google Ads">
+    <meta property="og:description" content="Technical SEO, schema architecture, GEO, Google Ads, and revenue-driven growth.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://popyakterseo.github.io/Portfolio/">
     <meta property="og:image" content="https://popyakterseo.github.io/Portfolio/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Popy Akter — SEO Manager portfolio. SEO is not rankings. SEO is revenue.">
+    <meta property="og:image:alt" content="Popy Akter, SEO Manager portfolio. SEO is not rankings. SEO is revenue.">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Popy Akter — SEO Manager, Technical SEO &amp; GEO Strategist">
-    <meta name="twitter:description" content="Technical SEO, schema architecture, GEO, and revenue-driven organic growth.">
+    <meta name="twitter:title" content="Popy Akter | SEO Manager, Technical SEO, GEO &amp; Google Ads">
+    <meta name="twitter:description" content="Technical SEO, schema architecture, GEO, Google Ads, and revenue-driven growth.">
     <meta name="twitter:image" content="https://popyakterseo.github.io/Portfolio/og-image.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1343,6 +1343,93 @@
         }
 
         /* ============================================
+           TOOLKIT (3 columns)
+           ============================================ */
+        .tools-grid--three { grid-template-columns: repeat(3, 1fr); gap: 48px 56px; }
+
+        /* ============================================
+           GOOGLE ADS REVIEW
+           ============================================ */
+        .ads-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 72px;
+            margin-bottom: 56px;
+        }
+
+        .ads-body p {
+            font-size: 17px;
+            line-height: 1.65;
+            color: var(--ink-soft);
+            margin-bottom: 20px;
+        }
+
+        .ads-panel {
+            border: 1px solid var(--accent-soft);
+            background: linear-gradient(135deg, var(--paper) 0%, var(--paper-warm) 100%);
+            padding: 32px;
+        }
+
+        .ads-panel .metric-label { margin-bottom: 20px; color: var(--accent); }
+
+        .ads-figures {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            border-top: 1px solid var(--hairline);
+            border-bottom: 1px solid var(--hairline);
+            margin-bottom: 20px;
+        }
+
+        .ads-figures div { padding: 20px 16px 20px 0; }
+        .ads-figures div + div { padding-left: 16px; border-left: 1px solid var(--hairline-soft); }
+
+        .ads-figures b {
+            font-family: var(--serif);
+            font-size: 40px;
+            font-weight: 300;
+            line-height: 1;
+            letter-spacing: -0.03em;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 8px;
+            font-variation-settings: "opsz" 144;
+        }
+
+        .ads-figures span, .ads-panel-note {
+            font-family: var(--mono);
+            font-size: 10px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--muted);
+            line-height: 1.4;
+        }
+
+        .ads-panel p.ads-panel-text {
+            font-size: 14.5px;
+            line-height: 1.6;
+            color: var(--ink-soft);
+            margin-bottom: 16px;
+        }
+
+        .subhead {
+            font-family: var(--mono);
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 960px) {
+            .tools-grid--three { grid-template-columns: 1fr 1fr; }
+            .ads-grid { grid-template-columns: 1fr; gap: 40px; }
+        }
+
+        @media (max-width: 560px) {
+            .tools-grid--three { grid-template-columns: 1fr; }
+        }
+
+        /* ============================================
            RESPONSIVE
            ============================================ */
         @media (max-width: 960px) {
@@ -1396,13 +1483,138 @@
             }
             html { scroll-behavior: auto; }
         }
+
+        /* ============================================
+           POLISH LAYER
+           ============================================ */
+        :root { --warm: #B5562F; --shadow: 0 18px 40px -22px rgba(26,26,26,0.35); }
+
+        section[id], #contact { scroll-margin-top: 84px; }
+        .progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, var(--accent), var(--warm)); z-index: 100; }
+
+        .topbar-shell { position: sticky; top: 0; z-index: 50; background: rgba(244,241,234,0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid transparent; transition: border-color .3s ease, box-shadow .3s ease; }
+        .topbar-shell.scrolled { border-bottom-color: var(--hairline); box-shadow: 0 8px 24px -18px rgba(0,0,0,.25); }
+        .topbar-shell .topbar { border-bottom: none; padding: 18px 0; }
+        .topbar nav a { position: relative; }
+        .topbar nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
+        .topbar nav a:hover::after, .topbar nav a.active::after { transform: scaleX(1); }
+        .topbar nav a.active { color: var(--accent); }
+        .topbar-cta { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: none; color: var(--paper); background: var(--ink); padding: 9px 16px; border-radius: 999px; text-decoration: none; transition: background .2s ease, transform .2s ease; }
+        .topbar-cta:hover { background: var(--accent); transform: translateY(-1px); }
+
+        .masthead { overflow: hidden; }
+        h1.name em { color: var(--warm); }
+
+        .hero-badge { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border: 1px solid var(--accent-soft); border-radius: 999px; color: var(--accent); background: var(--accent-tint); }
+        .hero-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: #2F9E6B; box-shadow: 0 0 0 0 rgba(47,158,107,.6); animation: ping 2s infinite; }
+        @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(47,158,107,.55); } 70% { box-shadow: 0 0 0 9px rgba(47,158,107,0); } 100% { box-shadow: 0 0 0 0 rgba(47,158,107,0); } }
+
+        .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; font-family: var(--sans); font-size: 14px; font-weight: 600; padding: 14px 22px; border-radius: 999px; text-decoration: none; transition: all .25s ease; }
+        .btn-primary { background: var(--accent); color: var(--paper); box-shadow: var(--shadow); }
+        .btn-primary:hover { background: var(--ink); transform: translateY(-2px); }
+        .btn-primary span { transition: transform .25s ease; }
+        .btn-primary:hover span { transform: translateX(4px); }
+        .btn-ghost { border: 1px solid var(--ink); color: var(--ink); }
+        .btn-ghost:hover { background: var(--ink); color: var(--paper); }
+
+        .portrait-frame { position: relative; max-width: 340px; isolation: isolate; }
+        .portrait-frame .portrait { position: relative; z-index: 1; }
+        .portrait-chip { z-index: 2; }
+        .portrait-frame::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid var(--accent-soft); background: var(--accent-tint); z-index: -1; }
+        .portrait { display: block; transition: filter .4s ease; }
+        .portrait-frame:hover .portrait { filter: grayscale(0) contrast(1.04); }
+        .portrait-chip { position: absolute; left: -28px; bottom: 28px; background: var(--ink); color: var(--paper); padding: 14px 18px; display: flex; gap: 12px; align-items: center; box-shadow: var(--shadow); }
+        .portrait-chip b { font-family: var(--serif); font-weight: 400; font-size: 30px; color: var(--accent-tint); letter-spacing: -.02em; }
+        .portrait-chip span { font-family: var(--mono); font-size: 9px; letter-spacing: .1em; text-transform: uppercase; line-height: 1.5; opacity: .85; }
+
+        .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 64px; border-top: 1px solid var(--hairline); }
+        .hero-stats div { padding: 24px 24px 0 0; }
+        .hero-stats div + div { padding-left: 24px; border-left: 1px solid var(--hairline-soft); }
+        .hero-stats b { display: block; font-family: var(--serif); font-weight: 300; font-size: clamp(30px, 3.4vw, 44px); line-height: 1; letter-spacing: -.03em; color: var(--accent); margin-bottom: 8px; }
+        .hero-stats span { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+
+        .marquee { background: var(--ink); color: var(--paper); overflow: hidden; padding: 22px 0; position: relative; z-index: 2; }
+        .marquee-track { display: flex; width: max-content; animation: scroll 60s linear infinite; font-family: var(--serif); font-size: 22px; font-weight: 300; font-style: italic; white-space: nowrap; }
+        .marquee:hover .marquee-track { animation-play-state: paused; }
+        .marquee-track span, .marquee-track .dup { display: inline-flex; align-items: center; }
+        .marquee-track span { padding: 0 6px; }
+        .marquee-track i { font-style: normal; color: var(--warm); padding: 0 22px; font-size: 14px; }
+        @keyframes scroll { to { transform: translateX(-50%); } }
+
+        .section-num { display: inline-block; justify-self: start; padding: 5px 10px; border: 1px solid var(--accent-soft); border-radius: 999px; background: var(--accent-tint); }
+        .section-title em { position: relative; }
+
+        .metrics-row { background: #fff; border: 1px solid var(--hairline); box-shadow: var(--shadow); }
+        .metric { border-top: 3px solid transparent; transition: border-color .3s ease, background .3s ease; }
+        .metric:hover { border-top-color: var(--accent); background: var(--paper); }
+        .metric-value em { color: var(--warm); }
+        .chart-frame { box-shadow: var(--shadow); }
+
+        .expertise-grid { border: none; gap: 20px; }
+        .domain { border: 1px solid var(--hairline); background: #FBFAF6; transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; overflow: hidden; }
+        .domain::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--warm)); transform: scaleX(0); transform-origin: left; transition: transform .4s ease; }
+        .domain:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--accent-soft); background: #fff; }
+        .domain:hover::after { transform: scaleX(1); }
+        .domain-id { padding: 3px 8px; border-radius: 999px; background: var(--accent-tint); }
+
+        .tool-list span { transition: padding-left .25s ease, color .25s ease; }
+        .tool-list span:hover { padding-left: 8px; color: var(--accent); }
+
+        .role-tag { transition: all .2s ease; }
+        .role-tag:hover { border-color: var(--accent); color: var(--accent); }
+
+        .ads-panel { box-shadow: var(--shadow); }
+        .framework .fw-step { transition: background .3s ease, transform .3s ease; }
+        .framework .fw-step:hover { background: #fff; }
+        .fw-num { transition: color .3s ease; }
+        .fw-step:hover .fw-num { color: var(--warm); }
+
+        .case summary:hover .case-title { color: var(--accent); }
+        .case[open] { background: linear-gradient(180deg, rgba(221,229,223,.35), transparent 60%); }
+
+        .roster-col li a::before { content: "\2197\00a0"; color: var(--muted-soft); font-family: var(--mono); font-size: 12px; }
+
+        .doc-card { transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease, background .3s ease; }
+        .doc-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+
+        .to-top { position: fixed; right: 24px; bottom: 24px; width: 46px; height: 46px; border-radius: 50%; background: var(--accent); color: var(--paper); border: none; font-size: 18px; cursor: pointer; box-shadow: var(--shadow); opacity: 0; transform: translateY(12px); pointer-events: none; transition: all .3s ease; z-index: 60; }
+        .to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+        .to-top:hover { background: var(--ink); }
+
+        .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+        .reveal.in { opacity: 1; transform: none; }
+
+        @media (max-width: 960px) {
+            .hero-stats { grid-template-columns: repeat(2, 1fr); }
+            .hero-stats div:nth-child(3) { padding-left: 0; border-left: none; }
+            .portrait-chip { left: auto; right: -12px; }
+            .topbar-cta { display: none; }
+        }
+        @media (max-width: 560px) {
+            .portrait-frame { max-width: 220px; }
+            .marquee-track { font-size: 18px; }
+            .masthead-meta > div:last-child { display: none; }
+            .portrait-chip { right: -8px; bottom: 16px; padding: 10px 14px; }
+            .portrait-chip b { font-size: 24px; }
+        }
+        @media print {
+            .topbar-shell, .marquee, .progress, .to-top, .hero-cta { display: none; }
+            .reveal { opacity: 1; transform: none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .marquee-track { animation: none; }
+            .reveal { opacity: 1; transform: none; }
+        }
     </style>
 </head>
 <body>
 
-    <div class="wrap">
+    <div class="progress" id="progress"></div>
 
-        <!-- TOP BAR -->
+    <!-- TOP BAR -->
+    <div class="topbar-shell" id="topbar">
+      <div class="wrap">
         <div class="topbar">
             <div class="brand">Popy <em>Akter</em></div>
             <nav>
@@ -1410,39 +1622,64 @@
                 <a href="#results">Results</a>
                 <a href="#expertise">Expertise</a>
                 <a href="#experience">Experience</a>
+                <a href="#google-ads">Ads</a>
                 <a href="#case-studies">Cases</a>
                 <a href="#clients">Clients</a>
                 <a href="./cv.html">CV</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <div>MMXXVI</div>
+            <a class="topbar-cta" href="mailto:popyakter4407@gmail.com">Hire me</a>
         </div>
+      </div>
+    </div>
+
+    <div class="wrap">
 
         <!-- MASTHEAD -->
         <header class="masthead">
             <div class="masthead-meta">
-                <div class="vol">Volume 01 · Portfolio</div>
-                <div>Dhaka — Vancouver · Remote</div>
+                <div class="hero-badge"><span class="dot"></span>Open to remote roles</div>
+                <div>Dhaka · Vancouver · Remote</div>
             </div>
 
             <div class="masthead-grid">
                 <div>
                     <h1 class="name">Popy<br>Akter<em>.</em></h1>
-                    <div class="role-line">SEO Manager <span class="sep">/</span> Technical SEO &amp; AEO <span class="sep">/</span> GEO &amp; Growth Strategist</div>
+                    <div class="role-line">SEO Manager <span class="sep">/</span> Technical SEO, AEO &amp; GEO <span class="sep">/</span> Google Ads &amp; Growth</div>
                     <p class="lede">
-                        Organic growth across 50+ client websites: technical foundations, dynamic schema, and content built to rank on Google and get cited by <em>AI answer engines</em> — measured in verified leads, not impressions.
+                        Organic and paid growth across 50+ client websites: technical foundations, dynamic schema, Google Ads run to each client's goals, and content built to rank on Google and get cited by <em>AI answer engines</em>. Measured in verified leads, not impressions.
                     </p>
+                    <div class="hero-cta">
+                        <a class="btn btn-primary" href="#case-studies">View case studies <span aria-hidden="true">&rarr;</span></a>
+                        <a class="btn btn-ghost" href="./cv.html">Download CV</a>
+                    </div>
                 </div>
 
                 <aside class="masthead-aside">
+                    <div class="portrait-frame">
                     <img class="portrait" src="https://drive.google.com/thumbnail?id=1UePGYm5DSzVba59h46qHx_AJDGND9rlf&sz=w800" alt="Portrait of Popy Akter, SEO Manager" loading="lazy">
-                    <div class="portrait-caption">
-                        <span>Portrait</span>
-                        <span>2026</span>
+                    <div class="portrait-chip"><b>+173%</b><span>Top-3 rankings<br>in 12 months</span></div>
                     </div>
                 </aside>
             </div>
+
+            <div class="hero-stats">
+                <div><b>50+</b><span>Client websites managed</span></div>
+                <div><b>3</b><span>Markets: Canada, US, UK</span></div>
+                <div><b>13</b><span>Disciplines, SEO to Ads</span></div>
+                <div><b>$39.34</b><span>Google Ads cost per conversion</span></div>
+            </div>
         </header>
+    </div>
+
+    <!-- CLIENT <span>Willowgreen Dental</span><i>&#10022;</i><span>Downtown Dental Centre</span><i>&#10022;</i><span>Forest Manor Dental</span><i>&#10022;</i><span>Strides Therapies</span><i>&#10022;</i><span>Everflow Eaves &amp; Exteriors</span><i>&#10022;</i><span>Smith Brothers Heat &amp; Air</span><i>&#10022;</i><span>Accolade Heating &amp; Air</span><i>&#10022;</i><span>Robson Home Builders</span><i>&#10022;</i><span>West Wholesale</span><i>&#10022;</i><span>Corbin &amp; Co</span><i>&#10022;</i><span>The Valley Life</span><i>&#10022;</i><span>NMN Supplement Canada</span><i>&#10022;</i><span>Pokeys</span><i>&#10022;</i><span>Trucks Financing</span><i>&#10022;</i><span>Pink Lime VC</span><i>&#10022;</i><span>Alberta Ambassador</span><i>&#10022;</i><span>Cerna Collision</span><i>&#10022;</i><span aria-hidden="true" class="dup"><span>Willowgreen Dental</span><i>&#10022;</i><span>Downtown Dental Centre</span><i>&#10022;</i><span>Forest Manor Dental</span><i>&#10022;</i><span>Strides Therapies</span><i>&#10022;</i><span>Everflow Eaves &amp; Exteriors</span><i>&#10022;</i><span>Smith Brothers Heat &amp; Air</span><i>&#10022;</i><span>Accolade Heating &amp; Air</span><i>&#10022;</i><span>Robson Home Builders</span><i>&#10022;</i><span>West Wholesale</span><i>&#10022;</i><span>Corbin &amp; Co</span><i>&#10022;</i><span>The Valley Life</span><i>&#10022;</i><span>NMN Supplement Canada</span><i>&#10022;</i><span>Pokeys</span><i>&#10022;</i><span>Trucks Financing</span><i>&#10022;</i><span>Pink Lime VC</span><i>&#10022;</i><span>Alberta Ambassador</span><i>&#10022;</i><span>Cerna Collision</span><i>&#10022;</i></span> -->
+    <div class="marquee" aria-label="Selected clients">
+        <div class="marquee-track">
+            MARQUEE
+        </div>
+    </div>
+
+    <div class="wrap">
 
         <!-- 01 · PROFILE -->
         <section id="summary">
@@ -1454,8 +1691,9 @@
 
             <div class="summary-grid">
                 <div class="summary-body">
-                    <p>I lead organic growth across a portfolio of more than fifty client websites — running technical audits, building structured data, producing pages in HTML, and owning the reporting line back to the client.</p>
+                    <p>I lead organic and paid growth across a portfolio of more than fifty client websites: running technical audits, building structured data, producing pages in HTML, and owning the relationship and reporting line back to the client.</p>
                     <p>My work spans classical search and what comes next. I rank content across <strong>SEO, AEO &amp; GEO</strong>, optimise for local map-pack visibility, and structure pages so answer engines can extract and cite them. AI handles velocity; the strategy and the judgement stay mine.</p>
+                    <p>On the paid side, I lead <strong>Google Ads</strong> to each client's requirements: setting up and reviewing campaigns, cutting wasted spend, and judging performance on cost per verified lead rather than clicks.</p>
                     <p>The part I care most about is the number at the end of the funnel. Traffic that does not convert is a vanity metric, so I audit lead tracking, separate real enquiries from spam, and report on what actually reached the client.</p>
                     <p><strong>Data-backed. Technically sound. Accountable to revenue.</strong></p>
                 </div>
@@ -1528,13 +1766,13 @@
                 <img src="https://drive.google.com/thumbnail?id=1tucIBexPu1MVF49QhD441BphcdrHxeNh&sz=w1600" alt="Google Search Console performance chart showing clicks and impressions growth from May 2025 to May 2026, with a marked upward trajectory beginning January 2026.">
                 <div class="chart-meta">
                     <div class="source">Source · Google Search Console</div>
-                    <div>Period · May 2025 — May 2026</div>
+                    <div>Period · May 2025 to May 2026</div>
                     <div>Trend · Compounding</div>
                 </div>
             </div>
 
             <p class="chart-caption">
-                A flat baseline through early 2025, then sustained acceleration into 2026 — the shape of a strategy compounding rather than spiking. What sat behind it: technical foundations first, dynamic schema across every service page, content architecture mapped to intent, and a deliberate shift toward AEO and GEO surfaces.
+                A flat baseline through early 2025, then sustained acceleration into 2026: the shape of a strategy compounding rather than spiking. What sat behind it: technical foundations first, dynamic schema across every service page, content architecture mapped to intent, and a deliberate shift toward AEO and GEO surfaces.
             </p>
         </section>
 
@@ -1595,7 +1833,7 @@
                     <ul>
                         <li>Full technical audits across crawl, index and site health</li>
                         <li>Dynamic PHP schema implementation</li>
-                        <li>Structured data — LocalBusiness, Service, Organization, FAQ</li>
+                        <li>Structured data: LocalBusiness, Service, Organization, FAQ</li>
                         <li>Crawlability and indexation diagnostics</li>
                         <li>Core Web Vitals and page speed</li>
                         <li>Canonicalisation, redirect mapping and duplicate resolution</li>
@@ -1603,7 +1841,6 @@
                         <li>Keyword cannibalisation resolution</li>
                     </ul>
                 </div>
-
                 <div class="domain">
                     <div class="domain-header">
                         <h3 class="domain-title">GEO <span style="font-style:italic;">+</span> AEO <span style="font-style:italic;">+</span> AI Search</h3>
@@ -1620,15 +1857,46 @@
                         <li>Prompt and query research for commercial intent</li>
                     </ul>
                 </div>
-
                 <div class="domain">
                     <div class="domain-header">
-                        <h3 class="domain-title">Off-Page <span style="font-style:italic;">&amp;</span> Authority</h3>
+                        <h3 class="domain-title">SEO Strategy <span style="font-style:italic;">&amp;</span> Research</h3>
                         <span class="domain-id">A.03</span>
                     </div>
                     <ul>
+                        <li>Keyword research and search demand analysis</li>
+                        <li>Competitor SEO benchmarking and SERP analysis</li>
+                        <li>Content gap identification and opportunity mapping</li>
+                        <li>Search intent classification and keyword-to-page mapping</li>
+                        <li>Commercial keyword prioritisation</li>
+                        <li>Topical authority and content cluster development</li>
+                        <li>Keyword difficulty and ranking opportunity assessment</li>
+                        <li>SEO forecasting and growth planning</li>
+                    </ul>
+                </div>
+                <div class="domain">
+                    <div class="domain-header">
+                        <h3 class="domain-title">On-Page SEO <span style="font-style:italic;">&amp;</span> Content</h3>
+                        <span class="domain-id">A.04</span>
+                    </div>
+                    <ul>
+                        <li>Title, meta description and heading optimisation</li>
+                        <li>Content quality, relevance and search intent auditing</li>
+                        <li>Internal linking architecture and link equity distribution</li>
+                        <li>Content refresh and declining-page recovery</li>
+                        <li>Image SEO and descriptive alt text</li>
+                        <li>SEO content briefs and editorial planning</li>
+                        <li>Duplicate content and cannibalisation prevention</li>
+                        <li>Content quality assurance before publication</li>
+                    </ul>
+                </div>
+                <div class="domain">
+                    <div class="domain-header">
+                        <h3 class="domain-title">Off-Page <span style="font-style:italic;">&amp;</span> Authority</h3>
+                        <span class="domain-id">A.05</span>
+                    </div>
+                    <ul>
                         <li>Multi-month backlink strategy and roadmapping</li>
-                        <li>Backlink audits — referring domains, DR profile, toxicity</li>
+                        <li>Backlink audits: referring domains, DR profile, toxicity</li>
                         <li>Delegating and reviewing an off-page execution team</li>
                         <li>Local citation building and NAP consistency</li>
                         <li>Editorial guest post outreach planning</li>
@@ -1636,27 +1904,10 @@
                         <li>Disavow file construction and link monitoring</li>
                     </ul>
                 </div>
-
-                <div class="domain">
-                    <div class="domain-header">
-                        <h3 class="domain-title">Lead Quality <span style="font-style:italic;">&amp;</span> Paid Media</h3>
-                        <span class="domain-id">A.04</span>
-                    </div>
-                    <ul>
-                        <li>End-to-end lead tracking verification</li>
-                        <li>Form submission auditing — real leads versus spam and duplicates</li>
-                        <li>Google Ads performance auditing against CTR, CPC and CPA</li>
-                        <li>Cost-per-conversion analysis and budget recommendations</li>
-                        <li>Landing page and conversion path alignment</li>
-                        <li>Analytics stack cleanup and event validation</li>
-                        <li>Organic and paid channel integration</li>
-                    </ul>
-                </div>
-
                 <div class="domain">
                     <div class="domain-header">
                         <h3 class="domain-title">Local SEO <span style="font-style:italic;">&amp;</span> Maps</h3>
-                        <span class="domain-id">A.05</span>
+                        <span class="domain-id">A.06</span>
                     </div>
                     <ul>
                         <li>Google Business Profile optimisation at scale</li>
@@ -1667,26 +1918,102 @@
                         <li>Map-pack visibility tracking by radius</li>
                     </ul>
                 </div>
-
                 <div class="domain">
                     <div class="domain-header">
-                        <h3 class="domain-title">Build <span style="font-style:italic;">&amp;</span> Production</h3>
-                        <span class="domain-id">A.06</span>
+                        <h3 class="domain-title">Google Ads <span style="font-style:italic;">&amp;</span> Paid Search</h3>
+                        <span class="domain-id">A.07</span>
+                    </div>
+                    <ul>
+                        <li>Campaign setup and management to client requirements</li>
+                        <li>Full account reviews: structure, bidding, budgets and assets</li>
+                        <li>Search term analysis and negative keyword management</li>
+                        <li>Performance auditing against CTR, CPC, CPA and conversion rate</li>
+                        <li>Conversion tracking verification before optimisation</li>
+                        <li>Cost-per-conversion analysis and budget recommendations</li>
+                        <li>Ad copy, assets and landing page alignment</li>
+                        <li>Paid and organic keyword strategy integration</li>
+                    </ul>
+                </div>
+                <div class="domain">
+                    <div class="domain-header">
+                        <h3 class="domain-title">Analytics <span style="font-style:italic;">&amp;</span> Lead Quality</h3>
+                        <span class="domain-id">A.08</span>
+                    </div>
+                    <ul>
+                        <li>GA4 performance analysis and event validation</li>
+                        <li>Google Search Console data analysis</li>
+                        <li>Microsoft Clarity heatmaps and user behaviour analysis</li>
+                        <li>End-to-end lead tracking verification</li>
+                        <li>Form submission auditing: real leads versus spam and duplicates</li>
+                        <li>Organic traffic and keyword performance segmentation</li>
+                        <li>KPI dashboards and monthly performance reporting</li>
+                        <li>CTR and engagement analysis for prioritisation</li>
+                    </ul>
+                </div>
+                <div class="domain">
+                    <div class="domain-header">
+                        <h3 class="domain-title">Conversion <span style="font-style:italic;">&amp;</span> Growth</h3>
+                        <span class="domain-id">A.09</span>
+                    </div>
+                    <ul>
+                        <li>Landing page SEO and conversion alignment</li>
+                        <li>Lead generation funnel analysis</li>
+                        <li>User journey and conversion-path auditing</li>
+                        <li>Form functionality and lead capture testing</li>
+                        <li>Organic traffic-to-enquiry performance analysis</li>
+                        <li>SEO and paid search opportunity alignment</li>
+                    </ul>
+                </div>
+                <div class="domain">
+                    <div class="domain-header">
+                        <h3 class="domain-title">Website Build <span style="font-style:italic;">&amp;</span> CMS</h3>
+                        <span class="domain-id">A.10</span>
                     </div>
                     <ul>
                         <li>Hand-written HTML and CSS for SEO-optimised pages</li>
-                        <li>Production-ready WordPress page builds with schema and internal links</li>
-                        <li>Full site rebuilds from demo through client approval to launch</li>
-                        <li>Elementor and Gutenberg block production</li>
-                        <li>WordPress backend optimisation</li>
+                        <li>AI-accelerated site builds from demo through approval to launch</li>
+                        <li>WordPress and WooCommerce administration and optimisation</li>
+                        <li>Elementor and Gutenberg page production</li>
+                        <li>Content migration and URL mapping</li>
+                        <li>Pre-launch SEO quality checks</li>
+                        <li>Image compression and media optimisation</li>
                         <li>Custom WordPress plugin development</li>
                     </ul>
                 </div>
-
+                <div class="domain">
+                    <div class="domain-header">
+                        <h3 class="domain-title">AI-Powered SEO <span style="font-style:italic;">&amp;</span> Automation</h3>
+                        <span class="domain-id">A.11</span>
+                    </div>
+                    <ul>
+                        <li>AI-assisted SEO research and competitive intelligence</li>
+                        <li>AI-powered content production with human editorial review</li>
+                        <li>LLM visibility research and prompt-based query analysis</li>
+                        <li>AI-assisted technical auditing and issue prioritisation</li>
+                        <li>AI-assisted structured data generation and validation</li>
+                        <li>Workflow automation for repetitive SEO operations</li>
+                        <li>AI-assisted reporting and data interpretation</li>
+                        <li>AI design and campaign tools: Claude, Google Stitch, Pomelli</li>
+                    </ul>
+                </div>
+                <div class="domain">
+                    <div class="domain-header">
+                        <h3 class="domain-title">Project Management <span style="font-style:italic;">&amp;</span> Team Ops</h3>
+                        <span class="domain-id">A.12</span>
+                    </div>
+                    <ul>
+                        <li>Cross-functional team leadership and task delegation</li>
+                        <li>SEO task prioritisation and resource allocation</li>
+                        <li>Technical issue documentation and developer handoff</li>
+                        <li>Website launch coordination and quality control</li>
+                        <li>Client onboarding and account management</li>
+                        <li>Process improvement and workflow development</li>
+                    </ul>
+                </div>
                 <div class="domain domain--wide">
                     <div class="domain-header">
                         <h3 class="domain-title">Client <span style="font-style:italic;">&amp;</span> Stakeholder Management</h3>
-                        <span class="domain-id">A.07</span>
+                        <span class="domain-id">A.13</span>
                     </div>
                     <ul>
                         <li>Direct client ownership across a live account portfolio</li>
@@ -1702,12 +2029,77 @@
             </div>
         </section>
 
-        <!-- 04 · EXPERIENCE -->
-        <section id="experience">
+        <!-- 04 · TOOLKIT -->
+        <section id="toolkit">
             <div class="section-head">
                 <div class="section-num">§ 04</div>
+                <h2 class="section-title">The <em>toolkit</em></h2>
+                <div class="section-kicker">Platforms in Daily Use</div>
+            </div>
+
+            <div class="tools-grid tools-grid--three">
+                <div class="tool-group">
+                    <h4><span>SEO Research</span><span>03</span></h4>
+                    <div class="tool-list">
+                        <span>Semrush</span>
+                        <span>Google Keyword Planner</span>
+                        <span>Google Search Console</span>
+                    </div>
+                </div>
+                <div class="tool-group">
+                    <h4><span>Analytics &amp; Tracking</span><span>04</span></h4>
+                    <div class="tool-list">
+                        <span>Google Analytics 4</span>
+                        <span>Microsoft Clarity</span>
+                        <span>GA4 Events</span>
+                        <span>Google Tag Manager (QA)</span>
+                    </div>
+                </div>
+                <div class="tool-group">
+                    <h4><span>Paid Media</span><span>03</span></h4>
+                    <div class="tool-list">
+                        <span>Google Ads</span>
+                        <span>Google Ads Keyword Planner</span>
+                        <span>Conversion Tracking</span>
+                    </div>
+                </div>
+                <div class="tool-group">
+                    <h4><span>CMS &amp; Build</span><span>05</span></h4>
+                    <div class="tool-list">
+                        <span>WordPress</span>
+                        <span>WooCommerce</span>
+                        <span>Elementor</span>
+                        <span>Gutenberg</span>
+                        <span>HTML, CSS &amp; PHP Schema</span>
+                    </div>
+                </div>
+                <div class="tool-group">
+                    <h4><span>AI Search &amp; Assistants</span><span>05</span></h4>
+                    <div class="tool-list">
+                        <span>ChatGPT</span>
+                        <span>Claude</span>
+                        <span>Perplexity</span>
+                        <span>Gemini</span>
+                        <span>Google AI Overviews</span>
+                    </div>
+                </div>
+                <div class="tool-group">
+                    <h4><span>AI Design &amp; Marketing</span><span>03</span></h4>
+                    <div class="tool-list">
+                        <span>Claude (site &amp; page builds)</span>
+                        <span>Google Stitch</span>
+                        <span>Pomelli by Google Labs</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 · EXPERIENCE -->
+        <section id="experience">
+            <div class="section-head">
+                <div class="section-num">§ 05</div>
                 <h2 class="section-title">Selected <em>experience</em></h2>
-                <div class="section-kicker">2017 — Present</div>
+                <div class="section-kicker">2017 to Present</div>
             </div>
 
             <div class="experience-entry">
@@ -1717,22 +2109,24 @@
                 </div>
                 <div class="exp-roles">
                     <div class="role">
-                        <div class="role-dates"><span class="ongoing"></span>Dec 2025<br>— Present</div>
+                        <div class="role-dates"><span class="ongoing"></span>Dec 2025<br>to Present</div>
                         <div class="role-body">
                             <h4>SEO Manager</h4>
-                            <p>Own end-to-end technical and on-page SEO strategy across a portfolio of 50+ client websites. Run advanced technical audits, resolving backend issues that block crawlability and indexation. Lead dynamic PHP schema deployment and structured data mapping for rich-result eligibility. Direct the off-page team on backlink acquisition, audit Google Ads performance against CPA, and present monthly KPI reporting to client owners and directors.</p>
+                            <p>Own end-to-end technical and on-page SEO strategy across 50+ client websites in Canada, the US and the UK. Lead Google Ads campaigns to each client's requirements, from setup and account reviews to budget and CPA optimisation. Communicate directly with clients, presenting monthly KPI reports to owners and directors. Build and rebuild client websites with AI-accelerated workflows, lead dynamic PHP schema deployment, and direct the off-page team on backlink acquisition.</p>
                             <div class="role-tags">
                                 <span class="role-tag">Technical SEO</span>
                                 <span class="role-tag">GEO &amp; AEO</span>
+                                <span class="role-tag">Google Ads Management</span>
+                                <span class="role-tag">Client Communication</span>
+                                <span class="role-tag">AI Website Builds</span>
                                 <span class="role-tag">Schema Markup</span>
-                                <span class="role-tag">Google Ads Audit</span>
                                 <span class="role-tag">Team Leadership</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="role">
-                        <div class="role-dates">Mar 2025<br>— Dec 2025</div>
+                        <div class="role-dates">Mar 2025<br>to Dec 2025</div>
                         <div class="role-body">
                             <h4>Project Manager</h4>
                             <p>Managed client-facing delivery across dental, home services, real estate and eCommerce accounts. Ran full website rebuilds from demo through client feedback to launch, coordinating developers, writers and the off-page team. Held direct approval cycles with business owners, handled technical objections, and drove account growth through proactive expansion proposals.</p>
@@ -1746,7 +2140,7 @@
                     </div>
 
                     <div class="role">
-                        <div class="role-dates">Jan 2024<br>— Mar 2025</div>
+                        <div class="role-dates">Jan 2024<br>to Mar 2025</div>
                         <div class="role-body">
                             <h4>Digital Marketing Strategist</h4>
                             <p>Coordinated cross-functional development and content teams to execute digital growth campaigns. Performed technical audits, competitor gap analysis and funnel-aligned SEO planning to surface high-impact organic opportunities. Monitored traffic, rankings and user behaviour through GA4 and Microsoft Clarity, refining marketing funnels iteratively.</p>
@@ -1768,9 +2162,9 @@
                 </div>
                 <div class="exp-roles">
                     <div class="role">
-                        <div class="role-dates">Aug 2023<br>— Dec 2023</div>
+                        <div class="role-dates">Aug 2023<br>to Dec 2023</div>
                         <div class="role-body">
-                            <h4>Management Trainee <span style="color:var(--muted); font-style:italic; font-size:14px; font-weight:400;">— Part-time</span></h4>
+                            <h4>Management Trainee <span style="color:var(--muted); font-style:italic; font-size:14px; font-weight:400;">· Part-time</span></h4>
                             <p>Provided virtual assistance and managed operational data through advanced Excel workflows. Streamlined internal processes and supported cross-departmental project coordination.</p>
                             <div class="role-tags">
                                 <span class="role-tag">Operations</span>
@@ -1781,7 +2175,7 @@
                     </div>
 
                     <div class="role">
-                        <div class="role-dates">Mar 2023<br>— Aug 2023</div>
+                        <div class="role-dates">Mar 2023<br>to Aug 2023</div>
                         <div class="role-body">
                             <h4>Intern</h4>
                             <p>Supported daily administrative operations, balancing multiple responsibilities under tight deadlines. Built time management and presentation skills through collaborative internal projects.</p>
@@ -1801,7 +2195,7 @@
                 </div>
                 <div class="exp-roles">
                     <div class="role">
-                        <div class="role-dates">May 2017<br>— Jul 2017</div>
+                        <div class="role-dates">May 2017<br>to Jul 2017</div>
                         <div class="role-body">
                             <h4>Office Coordinator</h4>
                             <p>Handled day-to-day office administration and cross-departmental communication. Organised and maintained critical documentation and scheduling.</p>
@@ -1815,10 +2209,80 @@
             </div>
         </section>
 
-        <!-- 05 · CASE STUDIES -->
+        <!-- 06 · GOOGLE ADS -->
+        <section id="google-ads">
+            <div class="section-head">
+                <div class="section-num">§ 06</div>
+                <h2 class="section-title">Google Ads <em>review</em></h2>
+                <div class="section-kicker">Paid Search · Managed to Client Goals</div>
+            </div>
+
+            <div class="ads-grid">
+                <div class="ads-body">
+                    <p>I manage and review Google Ads accounts against what each client actually needs: more booked patients, more estimate requests, or a lower cost per lead. Every review starts with one question: are the conversions being counted real? A campaign optimising toward spam or duplicate form fills will look efficient while quietly wasting budget.</p>
+                    <p>Paid and organic are planned together. Ads cover high-intent terms while organic rankings compound, search term data feeds keyword strategy, and landing pages are built to serve both channels. Findings go back to the client as clear budget recommendations, not a dashboard dump.</p>
+                </div>
+
+                <aside class="ads-panel">
+                    <div class="metric-label">Client · Willowgreen Dental</div>
+                    <div class="ads-figures">
+                        <div><b>11.43%</b><span>Click-through rate</span></div>
+                        <div><b>$39.34</b><span>Cost per conversion</span></div>
+                    </div>
+                    <p class="ads-panel-text">A tightly scoped campaign on high-intent treatment and city terms, run alongside the organic programme that nearly tripled top-three rankings.</p>
+                    <div class="ads-panel-note">Source · Google Ads</div>
+                </aside>
+            </div>
+
+            <div class="subhead">The review checklist · 8 points</div>
+            <div class="framework">
+                <div class="fw-step">
+                    <div class="fw-num">1</div>
+                    <div class="fw-title">Goals &amp; KPI Alignment</div>
+                    <div class="fw-desc">Agree what a conversion is worth to the client, then set CPA targets from that number.</div>
+                </div>
+                <div class="fw-step">
+                    <div class="fw-num">2</div>
+                    <div class="fw-title">Conversion Tracking</div>
+                    <div class="fw-desc">Verify every conversion action fires once, for real enquiries only, before optimising anything.</div>
+                </div>
+                <div class="fw-step">
+                    <div class="fw-num">3</div>
+                    <div class="fw-title">Account Structure</div>
+                    <div class="fw-desc">Campaigns and ad groups organised by service and intent rather than lumped together.</div>
+                </div>
+                <div class="fw-step">
+                    <div class="fw-num">4</div>
+                    <div class="fw-title">Search Terms &amp; Negatives</div>
+                    <div class="fw-desc">Review the queries that actually triggered ads, cut irrelevant spend, build negative lists.</div>
+                </div>
+                <div class="fw-step">
+                    <div class="fw-num">5</div>
+                    <div class="fw-title">Bidding &amp; Budget</div>
+                    <div class="fw-desc">Match bid strategy to data volume and pace budget toward the highest-converting terms.</div>
+                </div>
+                <div class="fw-step">
+                    <div class="fw-num">6</div>
+                    <div class="fw-title">Ads &amp; Assets</div>
+                    <div class="fw-desc">Ad copy relevance, sitelinks, call and location assets, and ad strength.</div>
+                </div>
+                <div class="fw-step">
+                    <div class="fw-num">7</div>
+                    <div class="fw-title">Landing Pages</div>
+                    <div class="fw-desc">Message match, load speed, and a short path to the form or call button.</div>
+                </div>
+                <div class="fw-step">
+                    <div class="fw-num">8</div>
+                    <div class="fw-title">Reporting</div>
+                    <div class="fw-desc">CTR, CPC, CPA and cost per verified lead, presented in plain commercial terms.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 07 · CASE STUDIES -->
         <section id="case-studies">
             <div class="section-head">
-                <div class="section-num">§ 05</div>
+                <div class="section-num">§ 07</div>
                 <h2 class="section-title">Case <em>studies</em></h2>
                 <div class="section-kicker">Selected Work</div>
             </div>
@@ -1826,7 +2290,7 @@
             <details class="case" open>
                 <summary>
                     <span class="case-num">CS / 01</span>
-                    <span class="case-title">Tripling Top 3 Rankings — Saskatoon Dental Practice</span>
+                    <span class="case-title">Tripling Top 3 Rankings: Saskatoon Dental Practice</span>
                     <span class="case-toggle">+</span>
                 </summary>
                 <div class="case-content">
@@ -1836,11 +2300,11 @@
                     </div>
                     <div class="case-block">
                         <h5>Approach</h5>
-                        <p>Technical foundations first — crawl and indexation fixes, schema across every service page, internal links pointed only at live URLs. Then content architecture: service pages mapped to procedure-level intent, with new blog posts commissioned only after auditing existing pages for overlapping intent, so the practice never competed against itself. Local SEO ran in parallel with map-pack tracking on a 2.5km radius. Referring domains were built steadily rather than in spikes, and a tightly scoped Google Ads campaign covered high-intent terms while organic compounded.</p>
+                        <p>Technical foundations first: crawl and indexation fixes, schema across every service page, internal links pointed only at live URLs. Then content architecture: service pages mapped to procedure-level intent, with new blog posts commissioned only after auditing existing pages for overlapping intent, so the practice never competed against itself. Local SEO ran in parallel with map-pack tracking on a 2.5km radius. Referring domains were built steadily rather than in spikes, and a tightly scoped Google Ads campaign covered high-intent terms while organic compounded.</p>
                     </div>
                     <div class="case-block">
                         <h5>Outcome</h5>
-                        <p>Top-three positions nearly tripled year on year while total keyword count rose only 12% — the intended shape, since the work was about moving existing rankings up rather than inflating the footprint. Average position improved 8.5 places and click-through rate rose 17% even as the query mix widened. The Ads campaign returned an 11.43% CTR at $39.34 per conversion.</p>
+                        <p>Top-three positions nearly tripled year on year while total keyword count rose only 12%. That was the intended shape, since the work was about moving existing rankings up rather than inflating the footprint. Average position improved 8.5 places and click-through rate rose 17% even as the query mix widened. The Ads campaign returned an 11.43% CTR at $39.34 per conversion.</p>
                     </div>
                     <div class="case-figures">
                         <div class="case-figure"><b>49→134</b><span>Top 3 positions, +173%</span></div>
@@ -1856,13 +2320,13 @@
             <details class="case">
                 <summary>
                     <span class="case-num">CS / 02</span>
-                    <span class="case-title">Auditing Lead Volume Down to Lead Truth — Everflow Exteriors</span>
+                    <span class="case-title">Auditing Lead Volume Down to Lead Truth: Everflow Exteriors</span>
                     <span class="case-toggle">+</span>
                 </summary>
                 <div class="case-content">
                     <div class="case-block">
                         <h5>Challenge</h5>
-                        <p>Everflow's reporting counted raw form submissions as leads. That number looked healthy but told the client nothing useful — it bundled spam, duplicate entries and job applications together with real estimate requests, so cost-per-lead was unknowable and budget decisions were being made on a figure nobody had verified.</p>
+                        <p>Everflow's reporting counted raw form submissions as leads. That number looked healthy but told the client nothing useful. It bundled spam, duplicate entries and job applications together with real estimate requests, so cost-per-lead was unknowable and budget decisions were being made on a figure nobody had verified.</p>
                     </div>
                     <div class="case-block">
                         <h5>Approach</h5>
@@ -1870,7 +2334,7 @@
                     </div>
                     <div class="case-block">
                         <h5>Outcome</h5>
-                        <p>An honest baseline: 618 verified estimate leads across thirteen months, and 94 job applications separated out into their own pipeline. June 2026 set a record at 103 leads in a single month, up 74% year over year. When I later proposed a service-area expansion, the client declined on capacity grounds — the right answer, and one the accurate numbers made possible.</p>
+                        <p>An honest baseline: 618 verified estimate leads across thirteen months, and 94 job applications separated out into their own pipeline. June 2026 set a record at 103 leads in a single month, up 74% year over year. When I later proposed a service-area expansion, the client declined on capacity grounds: the right answer, and one the accurate numbers made possible.</p>
                     </div>
                     <div class="case-figures">
                         <div class="case-figure"><b>618</b><span>Verified leads, 13 months</span></div>
@@ -1884,7 +2348,7 @@
             <details class="case">
                 <summary>
                     <span class="case-num">CS / 03</span>
-                    <span class="case-title">A Technical Audit the Client Chose to Act On — Corbin &amp; Co</span>
+                    <span class="case-title">A Technical Audit the Client Chose to Act On: Corbin &amp; Co</span>
                     <span class="case-toggle">+</span>
                 </summary>
                 <div class="case-content">
@@ -1894,11 +2358,11 @@
                     </div>
                     <div class="case-block">
                         <h5>Approach</h5>
-                        <p>I audited the live site and returned four findings with business consequences attached rather than a list of errors. Google was serving a cached homepage with an outdated headline and form. Three analytics tools were running simultaneously with no verified confirmation that a single real lead was being counted. The contact form depended on custom code that would fail silently on the next plugin update, with no alert. And 46 of 273 pages targeted cities with near-identical copy and no genuine connection to the Langley brand — a duplication pattern that quietly erodes local relevance. I framed the underlying argument plainly: automation still needs a human watching it, because a form that stops working or a page ranking for the wrong city does more damage than no automation at all.</p>
+                        <p>I audited the live site and returned four findings with business consequences attached rather than a list of errors. Google was serving a cached homepage with an outdated headline and form. Three analytics tools were running simultaneously with no verified confirmation that a single real lead was being counted. The contact form depended on custom code that would fail silently on the next plugin update, with no alert. And 46 of 273 pages targeted cities with near-identical copy and no genuine connection to the Langley brand, a duplication pattern that quietly erodes local relevance. I framed the underlying argument plainly: automation still needs a human watching it, because a form that stops working or a page ranking for the wrong city does more damage than no automation at all.</p>
                     </div>
                     <div class="case-block">
                         <h5>Outcome</h5>
-                        <p>The client accepted every finding and ran the cleanup himself — metadata and title duplication, utility-page indexing, nofollow and empty-anchor issues, thin content, a dead internal link — then resubmitted the sitemap and requested reindexing on priority pages. He confirmed the value of the audit in writing. The forward proposal shifted budget from now-automated content toward local authority building, AI-search visibility, and SEO foundations for two divisions launching later in the year.</p>
+                        <p>The client accepted every finding and ran the cleanup himself (metadata and title duplication, utility-page indexing, nofollow and empty-anchor issues, thin content, a dead internal link), then resubmitted the sitemap and requested reindexing on priority pages. He confirmed the value of the audit in writing. The forward proposal shifted budget from now-automated content toward local authority building, AI-search visibility, and SEO foundations for two divisions launching later in the year.</p>
                     </div>
                     <div class="case-figures">
                         <div class="case-figure"><b>273</b><span>Pages audited</span></div>
@@ -1912,7 +2376,7 @@
             <details class="case">
                 <summary>
                     <span class="case-num">CS / 04</span>
-                    <span class="case-title">Building for Citation, Not Just Ranking — GEO &amp; AI Search</span>
+                    <span class="case-title">Building for Citation, Not Just Ranking: GEO &amp; AI Search</span>
                     <span class="case-toggle">+</span>
                 </summary>
                 <div class="case-content">
@@ -1922,11 +2386,11 @@
                     </div>
                     <div class="case-block">
                         <h5>Approach</h5>
-                        <p>I restructure content so that language models can extract and attribute it: direct answers placed in the opening lines, entity-rich passages that establish who the business is and where it operates, comparison tables, definitional blocks and FAQ sections shaped the way answer engines quote them. Underneath that sits the technical layer — clean schema, consistent entity signals, and crawler accessibility for AI agents alongside traditional bots. Off-page work targets the third-party sources these systems tend to cite, since trust is inherited as much as earned. Visibility is then monitored by querying ChatGPT, Perplexity, Gemini and AI Overviews directly for the commercial prompts a real buyer would use, and checking who gets named.</p>
+                        <p>I restructure content so that language models can extract and attribute it: direct answers placed in the opening lines, entity-rich passages that establish who the business is and where it operates, comparison tables, definitional blocks and FAQ sections shaped the way answer engines quote them. Underneath that sits the technical layer: clean schema, consistent entity signals, and crawler accessibility for AI agents alongside traditional bots. Off-page work targets the third-party sources these systems tend to cite, since trust is inherited as much as earned. Visibility is then monitored by querying ChatGPT, Perplexity, Gemini and AI Overviews directly for the commercial prompts a real buyer would use, and checking who gets named.</p>
                     </div>
                     <div class="case-block">
                         <h5>Outcome</h5>
-                        <p>A dual-channel approach that holds classical rankings while building presence on generative surfaces — and, just as importantly, a way to see what is happening there. Willowgreen currently surfaces on 56 AI-attributed queries and 26 SERP features. This is a fast-moving discipline and I treat it as one: monitored, tested, and revised against what the engines actually do rather than what the industry assumes.</p>
+                        <p>A dual-channel approach that holds classical rankings while building presence on generative surfaces and, just as importantly, a way to see what is happening there. Willowgreen currently surfaces on 56 AI-attributed queries and 26 SERP features. This is a fast-moving discipline and I treat it as one: monitored, tested, and revised against what the engines actually do rather than what the industry assumes.</p>
                     </div>
                     <div class="case-figures">
                         <div class="case-figure"><b>4</b><span>Answer engines monitored</span></div>
@@ -1953,7 +2417,7 @@
                     </div>
                     <div class="case-block">
                         <h5>Outcome</h5>
-                        <p>Consistent, valid structured data across the portfolio, improved rich-result eligibility, and clearer entity signals — the same signals that now feed AI citation. One implementation, deployed everywhere, maintained centrally.</p>
+                        <p>Consistent, valid structured data across the portfolio, improved rich-result eligibility, and clearer entity signals, the same signals that now feed AI citation. One implementation, deployed everywhere, maintained centrally.</p>
                     </div>
                 </div>
             </details>
@@ -1967,15 +2431,15 @@
                 <div class="case-content">
                     <div class="case-block">
                         <h5>Challenge</h5>
-                        <p>Several clients across HVAC, home building and heating had sites that ranked poorly and converted worse — dated layouts, weak local signals, and contact paths that lost visitors. Each rebuild had to satisfy an owner with strong opinions and limited patience for process.</p>
+                        <p>Several clients across HVAC, home building and heating had sites that ranked poorly and converted worse: dated layouts, weak local signals, and contact paths that lost visitors. Each rebuild had to satisfy an owner with strong opinions and limited patience for process.</p>
                     </div>
                     <div class="case-block">
                         <h5>Approach</h5>
-                        <p>I ran these end to end: staged demo build, structured feedback round with the owner, then launch. Service pages were written to keyword priorities the client set themselves, built in HTML with schema and internal linking in place from the start rather than retrofitted. Feedback was actioned specifically — button behaviour, copy changes, form field order, service-area lists reworked to remove redundant sub-areas while preserving the ones carrying local search value.</p>
+                        <p>I ran these end to end: staged demo build, structured feedback round with the owner, then launch. Service pages were written to keyword priorities the client set themselves, built in HTML with schema and internal linking in place from the start rather than retrofitted. Feedback was actioned specifically: button behaviour, copy changes, form field order, service-area lists reworked to remove redundant sub-areas while preserving the ones carrying local search value.</p>
                     </div>
                     <div class="case-block">
                         <h5>Outcome</h5>
-                        <p>Live, indexed, conversion-oriented sites with owner sign-off on record. On one home builder account, five priority service pages went live in a single cycle against the client's own stated keyword ranking — major renovations, custom shops, garages, barns and main floor renovations — and the client immediately asked for the same treatment in a second city.</p>
+                        <p>Live, indexed, conversion-oriented sites with owner sign-off on record. On one home builder account, five priority service pages went live in a single cycle against the client's own stated keyword ranking (major renovations, custom shops, garages, barns and main floor renovations), and the client immediately asked for the same treatment in a second city.</p>
                     </div>
                 </div>
             </details>
@@ -1989,11 +2453,11 @@
                 <div class="case-content">
                     <div class="case-block">
                         <h5>Challenge</h5>
-                        <p>Repetitive technical work — image conversion, geo-tagging, on-page checks, lead notification — consumed hours that should have gone to strategy, and manual handling introduced errors at portfolio scale.</p>
+                        <p>Repetitive technical work (image conversion, geo-tagging, on-page checks, lead notification) consumed hours that should have gone to strategy, and manual handling introduced errors at portfolio scale.</p>
                     </div>
                     <div class="case-block">
                         <h5>Approach</h5>
-                        <p>Built internal tools to remove the repetition: an unlimited WebP converter, a geo-tagging utility, and an SEO analyser. Separately developed a universal WordPress lead-notification plugin supporting Elementor Pro, Contact Form 7, WPForms, Gravity Forms and Fluent Forms, with a three-step setup wizard, automatic chat ID detection, and no hardcoded credentials — designed for reuse across any client site.</p>
+                        <p>Built internal tools to remove the repetition: an unlimited WebP converter, a geo-tagging utility, and an SEO analyser. Separately developed a universal WordPress lead-notification plugin supporting Elementor Pro, Contact Form 7, WPForms, Gravity Forms and Fluent Forms, with a three-step setup wizard, automatic chat ID detection, and no hardcoded credentials, designed for reuse across any client site.</p>
                     </div>
                     <div class="case-block">
                         <h5>Outcome</h5>
@@ -2003,10 +2467,10 @@
             </details>
         </section>
 
-        <!-- 06 · CLIENTS -->
+        <!-- 08 · CLIENTS -->
         <section id="clients">
             <div class="section-head">
-                <div class="section-num">§ 06</div>
+                <div class="section-num">§ 08</div>
                 <h2 class="section-title">Client <em>portfolio</em></h2>
                 <div class="section-kicker">Sectors &amp; Live Work</div>
             </div>
@@ -2067,14 +2531,14 @@
             </div>
 
             <p class="roster-note">
-                A selection from a portfolio of 50+ sites across Canada, the United States and the United Kingdom. Work spans technical audits, content and page production, local SEO, off-page authority, and paid media auditing. Additional references and reporting available on request.
+                A selection from a portfolio of 50+ sites across Canada, the United States and the United Kingdom. Work spans technical audits, content and page production, local SEO, off-page authority, and Google Ads management. Additional references and reporting available on request.
             </p>
         </section>
 
-        <!-- 07 · DOCUMENTS -->
+        <!-- 09 · DOCUMENTS -->
         <section>
             <div class="section-head">
-                <div class="section-num">§ 07</div>
+                <div class="section-num">§ 09</div>
                 <h2 class="section-title">Featured <em>documents</em></h2>
                 <div class="section-kicker">Sample Deliverables</div>
             </div>
@@ -2086,7 +2550,7 @@
                         <h3>Willowgreen Dental<br>12-Month SEO Case Study</h3>
                         <span class="doc-card-num">DOC / 01</span>
                     </div>
-                    <p>A full year-on-year breakdown built from live Google Search Console, GA4 and Semrush data — including the commercial keyword set, the informational set that supports it, and a note on every comparison that is not like for like.</p>
+                    <p>A full year-on-year breakdown built from live Google Search Console, GA4 and Semrush data, including the commercial keyword set, the informational set that supports it, and a note on every comparison that is not like for like.</p>
 
                     <div class="doc-metrics">
                         <div class="doc-metric">
@@ -2141,11 +2605,11 @@
                     <p>Frameworks for mapping entities, structuring topical clusters, and distributing page authority across large sites.</p>
                     <div class="doc-links">
                         <a href="https://drive.google.com/file/d/1ax2s-rwdTqpaxlSSHsJVhpCAiQPfeRl2/view?usp=drive_link" target="_blank" rel="noopener" class="doc-link">
-                            <span>Linking Strategy — Document I</span>
+                            <span>Linking Strategy · Document I</span>
                             <span class="arrow">&rarr;</span>
                         </a>
                         <a href="https://drive.google.com/file/d/1d5vJ64d3nV70mGilj-gUkTqwcGaLOaSF/view?usp=sharing" target="_blank" rel="noopener" class="doc-link">
-                            <span>Linking Strategy — Document II</span>
+                            <span>Linking Strategy · Document II</span>
                             <span class="arrow">&rarr;</span>
                         </a>
                     </div>
@@ -2156,7 +2620,7 @@
                         <h3>Off-Page Strategy &amp; Backlink Roadmap</h3>
                         <span class="doc-card-num">DOC / 04</span>
                     </div>
-                    <p>A six-month off-page playbook for a Canadian multi-location brand — backlink audit, phased acquisition plan, KPI tracker, editorial and niche link targets, plus a directory and citation master plan.</p>
+                    <p>A six-month off-page playbook for a Canadian multi-location brand: backlink audit, phased acquisition plan, KPI tracker, editorial and niche link targets, plus a directory and citation master plan.</p>
                     <div class="doc-links">
                         <a href="https://docs.google.com/spreadsheets/d/1XTJ1BSqipdhzfXgQBky0D9MWmf-Q6C7O/edit?usp=sharing&amp;ouid=110437046627069400645&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener" class="doc-link">
                             <span>View the six-month off-page playbook</span>
@@ -2167,10 +2631,10 @@
             </div>
         </section>
 
-        <!-- 08 · FRAMEWORK -->
+        <!-- 10 · FRAMEWORK -->
         <section>
             <div class="section-head">
-                <div class="section-num">§ 08</div>
+                <div class="section-num">§ 10</div>
                 <h2 class="section-title">The <em>framework</em></h2>
                 <div class="section-kicker">Method · 8 Stages</div>
             </div>
@@ -2214,15 +2678,15 @@
                 <div class="fw-step">
                     <div class="fw-num">8</div>
                     <div class="fw-title">Continuous Growth</div>
-                    <div class="fw-desc">Optimise and iterate on real performance data — never on assumption.</div>
+                    <div class="fw-desc">Optimise and iterate on real performance data, never on assumption.</div>
                 </div>
             </div>
         </section>
 
-        <!-- 09 · CREDENTIALS -->
+        <!-- 11 · CREDENTIALS -->
         <section>
             <div class="section-head">
-                <div class="section-num">§ 09</div>
+                <div class="section-num">§ 11</div>
                 <h2 class="section-title">Credentials <em>&amp; recognition</em></h2>
                 <div class="section-kicker">Education · Awards · Languages</div>
             </div>
@@ -2274,7 +2738,7 @@
         <div class="wrap">
             <div class="footer-grid">
                 <div class="footer-cta">
-                    Have a project where organic growth needs to <em>actually</em> move the business? Let's talk.
+                    Have a project where organic and paid growth need to <em>actually</em> move the business? Let's talk.
                 </div>
                 <div class="footer-contact">
                     <dl>
@@ -2303,5 +2767,43 @@
         </div>
     </footer>
 
+
+    <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+    <script>
+    (function () {
+        var bar = document.getElementById('progress'), top = document.getElementById('topbar'), btn = document.getElementById('toTop');
+        function onScroll() {
+            var y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
+            bar.style.width = (max > 0 ? y / max * 100 : 0) + '%';
+            top.classList.toggle('scrolled', y > 10);
+            btn.classList.toggle('show', y > 900);
+        }
+        addEventListener('scroll', onScroll, { passive: true }); onScroll();
+        btn.addEventListener('click', function () { scrollTo({ top: 0, behavior: 'smooth' }); });
+
+        var links = document.querySelectorAll('.topbar nav a[href^="#"]');
+        if ('IntersectionObserver' in window) {
+            var spy = new IntersectionObserver(function (es) {
+                es.forEach(function (e) {
+                    if (e.isIntersecting) links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id); });
+                });
+            }, { rootMargin: '-45% 0px -50% 0px' });
+            document.querySelectorAll('section[id]').forEach(function (s) { spy.observe(s); });
+
+            if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                var els = document.querySelectorAll('.section-head, .metrics-row, .chart-frame, .pillar, .domain, .tool-group, .experience-entry, .ads-grid, .fw-step, .case, .roster-col, .doc-card, .cred-col, .hero-stats');
+                var io = new IntersectionObserver(function (es) {
+                    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+                }, { threshold: 0.12 });
+                els.forEach(function (el, i) {
+                    el.classList.add('reveal');
+                    el.style.transitionDelay = ((i % 4) * 70) + 'ms';
+                    io.observe(el);
+                });
+            }
+        }
+    })();
+    </script>
 </body>
 </html>
